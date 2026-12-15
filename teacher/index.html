@@ -121,4 +121,23 @@ body.dark #dualThemeControl{background:#17263c;color:#fff}
 @media print{#dualThemeControl{display:none!important}}
 </style><script>
 (()=>{function init(){if(document.getElementById('dualThemeControl'))return;const key='gdgs-dual-theme';let mode='system';try{mode=localStorage.getItem(key)||'system'}catch{}if(!['light','dark','system'].includes(mode))mode='system';const mq=matchMedia('(prefers-color-scheme: dark)');const bar=document.createElement('div');bar.id='dualThemeControl';bar.setAttribute('role','group');bar.setAttribute('aria-label','Appearance');for(const m of ['light','dark','system']){const b=document.createElement('button');b.type='button';b.textContent=m[0].toUpperCase()+m.slice(1);b.dataset.mode=m;b.onclick=()=>{mode=m;try{localStorage.setItem(key,m)}catch{}apply()};bar.append(b)}function apply(){document.body.classList.toggle('dark',mode==='dark'||(mode==='system'&&mq.matches));for(const b of bar.children)b.setAttribute('aria-pressed',String(b.dataset.mode===mode))}document.body.append(bar);apply();mq.addEventListener?.('change',()=>{if(mode==='system')apply()});for(const id of ['dark','theme']){const b=document.getElementById(id);if(b)b.addEventListener('click',()=>{queueMicrotask(()=>{mode=document.body.classList.contains('dark')?'dark':'light';try{localStorage.setItem(key,mode)}catch{}apply()})})}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
-</script></body></html>
+</script><style id="appleGoldEdition">
+body:not(.dark){--bg:#f5f5f7;--paper:#fff;--ink:#1d1d1f;--muted:#66666b;--line:#e8e8ed;--accent:#806126;--soft:#faf6ed;--dark:#fff;background:#fff!important;color:#1d1d1f}
+body:not(.dark) :is(#portal,#gdStartPage,#gdInstallPage,#role43,.workspace,.content,.login-stage){background:#fff!important;color:#1d1d1f!important}
+body:not(.dark) :is(.sidebar,.side,.top,header){background:#fff!important;color:#1d1d1f!important;border:1px solid #e8e8ed}
+body:not(.dark) :is(.sidebar,.side) :is(a,button,small,.navgroup,.sidebottom){color:#363638!important}
+body:not(.dark) :is(.sidebar,.side) button:hover{background:#f5f5f7!important}
+body:not(.dark) :is(.loginPanel,.login-card,.dashcard,.tile,.card,.metric,.tool,.gdLibrarySpotlight,#list button){background:#fff!important;color:#1d1d1f!important;border:1px solid #e8e8ed!important;border-radius:22px;box-shadow:0 8px 30px #1d1d1f09}
+body:not(.dark) :is(.btn:not(.secondary),.primary){background:linear-gradient(115deg,#e8d5a8,#c5a059 52%,#ead8b1)!important;color:#211a0d!important;border:1px solid #b99b5e!important}
+body:not(.dark) :is(.optionalGoogle,#googleBtn){background:#fff!important;color:#202124!important;border-color:#dadce0!important}
+body:not(.dark) :is(h1,h2,h3,.subjectIcon){color:#1d1d1f}
+body:not(.dark) :is(.eyebrow,.edition41,.gdLibraryEyebrow){color:#806126!important}
+body:not(.dark) :is(.gatePhoto43,.loginPhoto){border-color:#d1b477;box-shadow:0 20px 60px #1d1d1f12}
+body.dark{--bg:#111113;--paper:#202024;--ink:#f5f5f7;--line:#39393f;--accent:#e3c58d;--soft:#302b23;background:#111113!important}
+body.dark :is(#portal,#gdStartPage,#gdInstallPage,#role43,.workspace,.content,.login-stage,.sidebar,.side){background:#111113!important}
+body.dark :is(.loginPanel,.login-card,.dashcard,.tile,.card,.metric,.tool,.gdLibrarySpotlight,.top,header,dialog,#list button,.entry,.leader-card,.leadership-hero){background:#202024!important;border-color:#39393f!important}
+body.dark :is(.btn,.primary,.secondary,.resource-link,.iconbtn){background:#302b23!important}
+body.dark :is(.optionalGoogle,#googleBtn){background:#fff!important;color:#202124!important}
+body.dark #dualThemeControl{background:#202024}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){body:not(.dark) :is(.btn:not(.secondary),.primary):not(.optionalGoogle):not(#googleBtn){background-size:180% 100%!important;transition:background-position .55s ease,transform .2s ease}body:not(.dark) :is(.btn:not(.secondary),.primary):not(.optionalGoogle):not(#googleBtn):hover{background-position:100% 0!important;transform:translateY(-1px)}}
+</style></body></html>
