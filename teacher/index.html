@@ -102,4 +102,23 @@ body:not(.dark) .top{background:#ffffffed;backdrop-filter:blur(12px)}
 .imperialCrystals{display:none!important}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){:is(.tile,.dashcard,.tool,#list button){transition:transform .22s ease,box-shadow .22s ease}:is(.tile,.dashcard,.tool,#list button):hover{transform:translateY(-3px);box-shadow:0 12px 28px #11263d19!important}}
 @media(prefers-reduced-motion:reduce){:is(.tile,.dashcard,.tool,#list button){animation:none!important;transition:none!important}}
-</style></body></html>
+</style><style id="dualPlatinum">
+body.dark{color-scheme:dark;--bg:#0b1120;--paper:#17263c;--ink:#f1f5f9;--muted:#b8c5d6;--line:#344155;--accent:#e3c58d;--soft:#25344a;--dark:#0b1120;background:#0b1120!important;color:#f1f5f9}
+body.dark :is(#portal,#gdStartPage,#gdInstallPage,#role43,.workspace,.content,.login-stage){background:#0b1120!important;color:#f1f5f9!important}
+body.dark :is(.loginPanel,.login-card,.dashcard,.tile,.card,.metric,.tool,.gdLibrarySpotlight,.top,header,dialog,#list button,.entry,.leader-card,.leadership-hero){background:#17263c!important;color:#f1f5f9!important;border-color:#344155!important;box-shadow:0 8px 24px #0003}
+body.dark :is(h1,h2,h3,h4,label,.subjectIcon,.eyebrow,.gdLibraryEyebrow,.edition41){color:#e3c58d!important}
+body.dark :is(p,.muted,.subtle,.caption,small){color:#cbd5e1}
+body.dark :is(input,select,textarea){background:#0b1120!important;color:#f1f5f9!important;border-color:#526178!important}
+body.dark :is(.sidebar,.side){background:#0b1120!important;color:#f1f5f9!important}
+body.dark :is(.btn,.primary,.secondary,.resource-link,.iconbtn){background:#25344a!important;color:#f1f5f9!important;border-color:#c5a059!important}
+body.dark :is(.optionalGoogle,#googleBtn){background:#fff!important;color:#202124!important}
+#dualThemeControl{position:fixed;right:12px;bottom:12px;z-index:1000;display:flex;gap:5px;padding:5px;background:#fff;color:#11263d;border:1px solid #c5a059;border-radius:12px;box-shadow:0 4px 18px #0002;font:13px system-ui}
+body.dark #dualThemeControl{background:#17263c;color:#fff}
+#dualThemeControl button{font:inherit;color:inherit;background:transparent;border:1px solid transparent;border-radius:7px;padding:8px;cursor:pointer}
+#dualThemeControl button[aria-pressed=true]{border-color:#c5a059;background:#c5a05922}
+#dualThemeControl button:focus-visible{outline:2px solid #c5a059}
+@media(prefers-reduced-motion:no-preference){body,.card,.tile,.loginPanel,.dashcard,#list button{transition:background-color .25s,color .25s,border-color .25s,box-shadow .25s}#dualThemeControl{animation:dualEnter .45s ease-out}@keyframes dualEnter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+@media print{#dualThemeControl{display:none!important}}
+</style><script>
+(()=>{function init(){if(document.getElementById('dualThemeControl'))return;const key='gdgs-dual-theme';let mode='system';try{mode=localStorage.getItem(key)||'system'}catch{}if(!['light','dark','system'].includes(mode))mode='system';const mq=matchMedia('(prefers-color-scheme: dark)');const bar=document.createElement('div');bar.id='dualThemeControl';bar.setAttribute('role','group');bar.setAttribute('aria-label','Appearance');for(const m of ['light','dark','system']){const b=document.createElement('button');b.type='button';b.textContent=m[0].toUpperCase()+m.slice(1);b.dataset.mode=m;b.onclick=()=>{mode=m;try{localStorage.setItem(key,m)}catch{}apply()};bar.append(b)}function apply(){document.body.classList.toggle('dark',mode==='dark'||(mode==='system'&&mq.matches));for(const b of bar.children)b.setAttribute('aria-pressed',String(b.dataset.mode===mode))}document.body.append(bar);apply();mq.addEventListener?.('change',()=>{if(mode==='system')apply()});for(const id of ['dark','theme']){const b=document.getElementById(id);if(b)b.addEventListener('click',()=>{queueMicrotask(()=>{mode=document.body.classList.contains('dark')?'dark':'light';try{localStorage.setItem(key,mode)}catch{}apply()})})}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
+</script></body></html>
