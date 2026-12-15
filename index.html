@@ -215,4 +215,72 @@ dialog{max-width:calc(100vw - 20px);max-height:calc(100dvh - 24px);overflow:auto
 #side4:has(#gdMobileNav)>button{display:none!important}
 }
 @media(min-width:761px){#gdMobileNav{display:none!important}}
-</style><script>(()=>{const nav=document.getElementById('side4');if(!nav)return;function sync(){const buttons=[...nav.querySelectorAll('button[data-tab]')];if(!buttons.length)return;let select=nav.querySelector('#gdMobileNav');if(!select){select=document.createElement('select');select.id='gdMobileNav';select.setAttribute('aria-label','Choose academic tool');for(const b of buttons){const o=document.createElement('option');o.value=b.dataset.tab;o.textContent=b.textContent;select.append(o)}select.onchange=()=>{const b=[...nav.querySelectorAll('button[data-tab]')].find(x=>x.dataset.tab===select.value);b?.click()};nav.prepend(select)}select.value=buttons.find(b=>b.classList.contains('active'))?.dataset.tab||buttons[0].dataset.tab}new MutationObserver(sync).observe(nav,{childList:true});sync()})();</script></body></html>
+</style><script>(()=>{const nav=document.getElementById('side4');if(!nav)return;function sync(){const buttons=[...nav.querySelectorAll('button[data-tab]')];if(!buttons.length)return;let select=nav.querySelector('#gdMobileNav');if(!select){select=document.createElement('select');select.id='gdMobileNav';select.setAttribute('aria-label','Choose academic tool');for(const b of buttons){const o=document.createElement('option');o.value=b.dataset.tab;o.textContent=b.textContent;select.append(o)}select.onchange=()=>{const b=[...nav.querySelectorAll('button[data-tab]')].find(x=>x.dataset.tab===select.value);b?.click()};nav.prepend(select)}select.value=buttons.find(b=>b.classList.contains('active'))?.dataset.tab||buttons[0].dataset.tab}new MutationObserver(sync).observe(nav,{childList:true});sync()})();</script><style id="mobileFit2026">
+@media(max-width:760px){
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;margin:0;padding:0!important}
+#dualThemeControl{position:static!important;display:inline-flex;flex:none;box-shadow:none;padding:2px;border:1px solid #d1b477;border-radius:8px;margin:0;animation:none}
+#dualThemeControl button{font-size:11px;padding:5px;min-height:32px}
+#dualThemeControl select{font:inherit;min-height:40px;max-width:100%;color:inherit;background:transparent;border:0;padding:4px}
+#dualThemeControl:has(select) button{display:none}
+img{max-width:100%}
+}
+</style><script id="mobileThemePlacement">(()=>{const mq=matchMedia('(max-width:760px)');function setup(){const bar=document.getElementById('dualThemeControl');if(!bar)return;let sel=bar.querySelector('select');if(!sel){sel=document.createElement('select');sel.setAttribute('aria-label','Appearance');for(const x of ['light','dark','system']){const o=document.createElement('option');o.value=x;o.textContent=x[0].toUpperCase()+x.slice(1);sel.append(o)}sel.onchange=()=>bar.querySelector('button[data-mode="'+sel.value+'"]')?.click();bar.append(sel);const sync=()=>{const b=bar.querySelector('[aria-pressed="true"]');if(b)sel.value=b.dataset.mode};new MutationObserver(sync).observe(bar,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});sync()}function place(){sel.hidden=!mq.matches;const dest=document.querySelector('.portalbar')||document.querySelector('#teacherGate:not([hidden]) .login-card')||document.querySelector('.shell:not([hidden]) .top')||document.querySelector('body > header');if(mq.matches&&dest){if(bar.parentNode!==dest)dest.append(bar)}else if(bar.parentNode!==document.body)document.body.append(bar)}place();mq.addEventListener?.('change',place);const gate=document.getElementById('teacherGate'),shell=document.querySelector('.shell');if(gate&&shell){const ob=new MutationObserver(place);for(const n of [gate,shell])ob.observe(n,{attributes:true,attributeFilter:['hidden']})}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup()})();</script><style id="mobileMainFit">@media(max-width:760px){
+#portal{padding:0!important;overflow:auto;overscroll-behavior:contain}
+#portal .portalbar{gap:6px!important;padding:5px 8px!important;min-height:48px;flex-wrap:wrap}
+#portal .portalbar img{width:34px!important;height:34px!important;object-fit:contain}
+.portalbar .brandtitle{font-size:12px;line-height:1.15;min-width:0}
+.portalbar .v4tag{font-size:9px}.portalbar .spacer{flex:1;min-width:0}
+.portalbar .btn.small{min-height:40px;padding:5px 8px;font-size:11px}
+#gdStartPage:not([hidden]),#gdInstallPage:not([hidden]){width:100%;max-width:440px;min-height:0!important;padding:8px 14px 12px!important;gap:7px!important;margin:0 auto!important;justify-content:center}
+.gdEntryPage>img{width:48px!important;height:48px!important}
+.gdEntryPage h1,.gdEntryPage h2{font-size:clamp(20px,6vw,28px)!important;line-height:1.12}
+.gdEntryPage p,.gdEntryPage small{font-size:12px;line-height:1.35}
+.gdEntryPage .gdEntryCampus{width:100%!important;height:clamp(86px,22svh,145px)!important;max-height:none!important;object-fit:cover}
+.gdEntryPage .gdAppIcon{width:64px!important;height:64px!important}
+#portal .roleGate43:not(.hidden4){padding:6px 10px!important;gap:5px!important;margin:0 auto!important}
+.gateHero43{padding:8px!important;border-radius:14px!important}
+.gateHero43>img{height:38px!important;margin:0 auto!important}
+.gateHero43 h1{font-size:22px!important;margin:3px 0!important}
+.gateHero43 h2{font-size:15px!important;margin:4px 0!important}
+.gateHero43 p{font-size:11px!important;line-height:1.25;margin:3px 0!important}
+.gateKicker43{font-size:9px!important}
+.roleGrid43{gap:6px!important;margin:5px 0!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.roleGrid43 button{padding:6px!important;min-height:64px!important}
+.roleGrid43 svg{width:24px!important;height:24px!important}
+.gateCredits43{display:grid!important;grid-template-columns:1fr 1fr;gap:6px!important;margin:4px 0!important;padding:4px 0!important;text-align:center}
+.gateCredits43>span{display:none}.gateCredits43 small{font-size:10px;line-height:1.15}
+.gatePhoto43{min-height:0!important;height:clamp(64px,15svh,100px)!important;max-height:none!important;flex:none}
+.gatePhoto43 img:not(.campusSeal){height:100%!important}
+.gatePhoto43 .campusSeal{width:30px!important;height:30px!important;padding:2px}
+.gatePhoto43>div{padding:6px!important}.gatePhoto43>div h2{font-size:13px!important;margin:0}.gatePhoto43>div small,.gatePhoto43>div p{font-size:10px!important;margin:0}
+#login4:not(.hidden4){min-height:0!important;padding:6px 10px!important;gap:6px!important;margin:0!important;justify-content:flex-start}
+#login4 .loginPhoto{height:clamp(65px,15svh,100px)!important;max-height:none!important;min-height:0!important}
+#login4 .loginPhoto img{height:100%!important}
+#login4 .loginPanel{padding:10px!important;gap:5px!important}
+#login4 .loginPanel>img{height:42px!important;width:42px!important;margin:0 auto!important}
+#login4 .loginPanel h3{font-size:17px;line-height:1.2;margin:4px 0}
+#login4 .newAuthPanel{margin:4px 0;gap:5px}
+#gdAccountChoice,#gdAccountMethod{gap:5px}
+#login4 .loginPanel .btn{margin:2px 0!important;min-height:44px!important}
+#login4 .loginPanel input,#login4 .loginPanel select{font-size:16px;min-height:44px;max-width:100%}
+#login4 .loginPanel .smallnote{font-size:11px;line-height:1.25;margin:4px 0}
+#portal:has(#role43:not(.hidden4)) .portalfooter{display:none}
+#gdMentor{max-height:94svh;width:min(94vw,680px)}
+.gdMentorInner{padding:10px!important;font-size:12px;line-height:1.35}
+.gdMentorInner>img{width:42px;height:42px}
+.gdMentorInner h2{font-size:17px;margin:4px 0}
+.gdMentorInner h3{font-size:13px;margin:4px 0}
+.gdMentorInner p{margin:4px 0}
+.gdMentorInner article{padding:8px;margin:5px 0}
+.gdMentorTeam{grid-template-columns:1fr 1fr!important;gap:6px!important}
+#authDialog{width:calc(100% - 20px);max-height:94svh;overflow:auto;padding:12px!important}
+#authDialog input{font-size:16px}
+#dash4 .gdPageLogo{width:42px;height:42px;margin:5px auto}
+.portallayout{gap:6px!important;padding:6px!important;min-width:0}
+.workspace{min-width:0;padding:8px!important}
+.side{max-width:100%;padding:5px!important;gap:5px!important}
+.dashcard,.gdLibrarySpotlight{padding:12px!important}
+}
+@media(max-width:760px) and (max-height:570px){.gdEntryPage .gdEntryCampus{height:75px!important}.gatePhoto43{height:62px!important}#login4 .loginPhoto{height:60px!important}}
+</style></body></html>
