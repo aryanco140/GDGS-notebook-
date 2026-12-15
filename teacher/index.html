@@ -84,4 +84,22 @@ demo.addEventListener('click',async()=>{if(auth?.currentUser)await api.signOut(a
 logout.addEventListener('click',async()=>{showGate('Signed out.');if(auth?.currentUser){try{await api.signOut(auth)}catch{info.textContent='Sign-out could not complete. Retry or close this browser tab.'}}});
 if(!config.apiKey||!config.authDomain||!config.projectId){info.textContent='Secure teacher login is not configured. Only the fictional-data demo is available.'}
 else{try{const app=await import('https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js');api=await import('https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js');auth=api.getAuth(app.initializeApp(config));await api.setPersistence(auth,api.browserSessionPersistence);form.hidden=false;info.textContent='Use your school-approved teacher account.';api.onIdTokenChanged(auth,async u=>{const current=++generation;if(!u){if(mode!=='demo')showGate();return}try{const token=await u.getIdTokenResult();if(current!==generation)return;if(u.emailVerified&&token.claims.teacher===true){openWorkspace('verified')}else{showGate('Access denied: verified email and administrator-approved teacher role are required.');await api.signOut(auth)}}catch{if(current===generation)showGate('Unable to verify teacher authorization.')}});form.addEventListener('submit',async e=>{e.preventDefault();const password=pass.value;pass.value='';const btn=form.querySelector('[type=submit]');btn.disabled=true;try{await api.signInWithEmailAndPassword(auth,email.value.trim(),password)}catch{info.textContent='Sign-in failed. Check your details or contact the school administrator.'}finally{btn.disabled=false}});document.getElementById('teacherReset').addEventListener('click',async()=>{if(!email.reportValidity())return;try{await api.sendPasswordResetEmail(auth,email.value.trim());info.textContent='If the account exists, a reset email will be sent.'}catch{info.textContent='Password reset unavailable. Contact the administrator.'}})}catch{form.hidden=true;info.textContent='Teacher authentication could not start. Contact the school administrator.'}}
-</script></body></html>
+</script><style id="imperialPlatinum2026">
+:root{--platinum-navy:#11263d;--platinum-gold:#c5a059;--platinum-ivory:#f6f5f0;--platinum-line:#e5e7eb}
+body:not(.dark){background:#f6f5f0;color:#11263d}
+body:not(.dark) :is(.loginPanel,.login-card,.dashcard,.tile,.card,.metric,.tool,.gdLibrarySpotlight){background:linear-gradient(145deg,#fff 65%,#faf9f5)!important;color:#11263d;border:1px solid #e5e7eb!important;border-radius:18px;box-shadow:0 8px 28px #11263d0b}
+body:not(.dark) :is(.sidebar,.side){background:#11263d!important;color:#fff}
+body:not(.dark) :is(.btn:not(.secondary),.primary){background:#11263d!important;color:#fff!important;border:1px solid #c5a059!important;box-shadow:0 4px 12px #11263d18}
+body:not(.dark) :is(.optionalGoogle,#googleBtn){background:#fff!important;color:#202124!important;border:1px solid #dadce0!important}
+body:not(.dark) :is(.gatePhoto43,.loginPhoto){border:1px solid #c5a059;border-radius:20px;overflow:hidden;box-shadow:0 18px 50px #11263d1c}
+body:not(.dark) :is(#gdStartPage,#gdInstallPage){background:radial-gradient(ellipse at top right,#e9e2d1 0,transparent 45%),linear-gradient(145deg,#fff,#f6f5f0)!important;color:#11263d}
+body:not(.dark) :is(.gdLibraryEyebrow,.eyebrow,.edition41){color:#806126!important;letter-spacing:.13em}
+body:not(.dark) :is(.workspace,.content){background:#f6f5f0}
+body:not(.dark) #list button{background:linear-gradient(145deg,#fff,#f6f5f0)!important;color:#11263d!important;border:1px solid #e5e7eb!important;border-radius:16px;box-shadow:0 6px 20px #11263d0c}
+body:not(.dark) .subjectIcon{color:#11263d!important}
+body:not(.dark) :is(.top,header){border-bottom:1px solid #c5a05955}
+body:not(.dark) .top{background:#ffffffed;backdrop-filter:blur(12px)}
+.imperialCrystals{display:none!important}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){:is(.tile,.dashcard,.tool,#list button){transition:transform .22s ease,box-shadow .22s ease}:is(.tile,.dashcard,.tool,#list button):hover{transform:translateY(-3px);box-shadow:0 12px 28px #11263d19!important}}
+@media(prefers-reduced-motion:reduce){:is(.tile,.dashcard,.tool,#list button){animation:none!important;transition:none!important}}
+</style></body></html>
