@@ -54,4 +54,14 @@ body.dark :is(.btn,.primary,.secondary,.resource-link,.iconbtn){background:#302b
 body.dark :is(.optionalGoogle,#googleBtn){background:#fff!important;color:#202124!important}
 body.dark #dualThemeControl{background:#202024}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){body:not(.dark) :is(.btn:not(.secondary),.primary):not(.optionalGoogle):not(#googleBtn){background-size:180% 100%!important;transition:background-position .55s ease,transform .2s ease}body:not(.dark) :is(.btn:not(.secondary),.primary):not(.optionalGoogle):not(#googleBtn):hover{background-position:100% 0!important;transform:translateY(-1px)}}
-</style></html>
+</style><style id="mobileFitCommon">
+@media(max-width:760px){
+html{max-width:100%;overflow-x:hidden}body{margin:0;padding-bottom:0!important;max-width:100%;overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box}
+img,svg,iframe{max-width:100%}
+#dualThemeControl{position:static!important;inset:auto!important;display:inline-flex;max-width:100%;flex-shrink:0;gap:2px;padding:2px;box-shadow:none;animation:none!important}
+#dualThemeControl button{font-size:11px;min-height:44px;padding:5px 7px;white-space:nowrap}
+input,select,textarea{max-width:100%;font-size:16px!important}
+dialog{max-width:calc(100vw - 20px);max-height:calc(100dvh - 24px);overflow:auto}
+}
+</style><script>(()=>{const move=()=>{const b=document.getElementById('dualThemeControl');const h=document.querySelector('.portalbar')||document.querySelector('body > header')||document.querySelector('#teacherGate .login-card');if(b&&h&&matchMedia('(max-width:760px)').matches)h.append(b);else if(b&&h&&b.parentElement===h)document.body.append(b)};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',move);else move();matchMedia('(max-width:760px)').addEventListener?.('change',move)})();</script><style id="mobileFitLibrary">@media(max-width:760px){body>header{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:6px 10px}body>header>img{width:32px;height:32px;margin:0!important}body>header>a{font-size:12px;color:inherit}main{padding:8px 10px}.campusHero{margin-bottom:8px;border-radius:12px}.campusHero>img{height:clamp(80px,17dvh,125px)}.campusHero>div{padding:8px 12px}.campusHero>div>img{width:28px;height:28px}.campusHero h1{font-size:20px;margin:3px 0}.campusHero p{font-size:10px}.libraryTools{padding:6px!important;margin:6px 0!important}#crumb{margin:6px 0;font-size:13px}#back{padding:6px 10px;min-height:44px}#list{margin-top:8px;gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))!important}#list.classes{grid-template-columns:repeat(3,minmax(0,1fr))!important}#list button{min-height:64px!important;padding:8px!important;font-size:13px;line-height:1.2}#list.classes button{min-height:44px!important;font-size:15px}#list .subjectIcon{font-size:24px!important;min-height:0!important;height:auto!important}main>p:last-of-type{font-size:11px;margin:8px 0}#reader{padding:10px}#reader iframe{height:55dvh}#reader button,#reader a{min-height:44px;display:inline-flex;align-items:center;margin:2px}}</style></html>
