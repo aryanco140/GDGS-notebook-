@@ -324,4 +324,11 @@ body.teacher-wall-mode #view{animation:none}
  .wf-column-wall .wf-mentor p{font-size:9px}
  .wf-column-wall .wf-developers .wf-person{min-height:44px}
 }
+
+/* Uniform portrait frames; initials remain until an approved photo is supplied. */
+.wf-column-wall .wf-leader-row .wf-photo,.wf-column-wall .wf-leader-row .wf-photo-slot{width:clamp(48px,6vw,72px);border:2px solid #e6bd6b;outline:1px solid #b88d45;outline-offset:2px}
+.wf-column-wall .wf-leader-row .wf-photo img{object-position:center 24%}
+.wf-column-wall .wf-photo-slot{position:relative;background:radial-gradient(ellipse at 30% 15%,#fff3cc,#d3a653 58%,#aa833b)}
+@media(max-width:700px){.wf-column-wall .wf-leader-row .wf-photo,.wf-column-wall .wf-leader-row .wf-photo-slot{width:43px}}
+@media(max-width:700px) and (max-height:720px){.wf-column-wall .wf-leader-row .wf-photo,.wf-column-wall .wf-leader-row .wf-photo-slot{width:39px}}
 </style><script src="catalog-1.js"></script><script src="catalog-2.js"></script><script src="catalog-3.js"></script><script src="catalog-4.js"></script><script src="classroom-3d.js"></script><script src="studio-v3.js"></script></body></html>
