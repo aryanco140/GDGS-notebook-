@@ -1,5 +1,5 @@
 /* Teacher-only offline cache; external official paper files are not cached. */
-const CACHE='gdgs-teacher-studio-v3-2';
+const CACHE='gdgs-teacher-studio-v3-3';
 const HOME=new URL('./index.html',self.location.href).href;
 const ASSETS=['catalog-1.js','catalog-2.js','catalog-3.js','catalog-4.js','classroom-3d.js','studio-v3.js'].map(s=>new URL(s,self.location.href).href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll([HOME,...ASSETS]);await self.skipWaiting()})()));
