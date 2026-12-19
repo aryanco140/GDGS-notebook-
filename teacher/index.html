@@ -360,4 +360,52 @@ body.teacher-wall-mode #view{animation:none}
 @media(max-width:700px){.wf-feature-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"manager" "leaders" "developers" "mentor";gap:8px}.wf-manager-feature{padding:10px;gap:12px;min-height:96px;border-radius:14px}.wf-manager-feature .wf-manager-portrait{width:64px;outline-offset:2px;font-size:21px}.wf-manager-feature h2{font-size:clamp(23px,5.8vw,30px);margin:2px 0 4px}.wf-manager-feature small{font-size:10px}.wf-manager-feature p{font-size:10px}.wf-feature-wall .wf-leadership-area .wf-leaders{gap:5px}.wf-feature-wall .wf-leadership-area .wf-leader-row{padding:6px 9px;min-height:47px;border-radius:11px}.wf-feature-wall .wf-leadership-area .wf-person-copy h3{font-size:clamp(16px,4vw,20px)}.wf-feature-wall .wf-leadership-area .wf-principal{min-height:54px}.wf-feature-wall .wf-principal .wf-photo{width:43px}.wf-feature-wall .wf-developers .wf-person{padding:6px 5px;min-height:48px;gap:2px 5px}.wf-feature-wall .wf-developers .wf-person h3{font-size:clamp(14px,3.6vw,18px)}.wf-feature-wall .wf-developers .wf-medal{width:30px}.wf-feature-wall .wf-mentor{padding:7px 8px;min-height:0;gap:8px}.wf-feature-wall .wf-mentor .wf-medal{width:40px}.wf-feature-wall .wf-mentor h2{font-size:20px}.wf-feature-wall .wf-mentor p{font-size:10px}}
 @media(max-width:700px) and (max-height:720px){.wf-feature-layout{gap:6px}.wf-manager-feature{padding:7px 9px;min-height:76px}.wf-manager-feature .wf-manager-portrait{width:54px}.wf-manager-feature h2{font-size:21px}.wf-manager-feature p{display:none}.wf-feature-wall .wf-leadership-area .wf-leader-row{padding:4px 8px;min-height:40px}.wf-feature-wall .wf-leadership-area .wf-principal{min-height:46px}.wf-feature-wall .wf-principal .wf-photo{width:38px}.wf-feature-wall .wf-mentor{padding:6px 8px}.wf-feature-wall .wf-mentor p{display:none}.wf-feature-wall .wf-developers .wf-person{min-height:42px}.wf-feature-wall .wf-section-label{margin-bottom:4px}}
 @media(prefers-reduced-motion:reduce){.wf-manager-feature,.wf-manager-feature:before{animation:none!important}}
+
+/* Signature light edition: the same ivory/gold tokens as the core Teacher Studio. */
+.wf-feature-wall{
+ --wf-ink:#302a20;--wf-muted:#6f6555;--wf-gold:#8b682d;--wf-edge:#dbccab;--wf-soft:#f6edda;--wf-card:#fffdf8;--wf-inner:#f9f4e7;
+ color:var(--wf-ink);background:radial-gradient(ellipse at 6% 0%,#fffefa 0%,#faf6ec 42%,#f0e4ca 100%);border:1px solid #d8c29a;box-shadow:0 14px 42px #74592318;isolation:isolate
+}
+.wf-feature-wall:before{background:conic-gradient(from 45deg,transparent 0%,#d9bc7b1b 12%,transparent 25%,#fffdf3a3 40%,transparent 56%,#bc994824 75%,transparent)}
+.wf-feature-wall:after{border-color:#c4a06438}
+.wf-feature-wall .wf-title h1{color:#302a20;font-weight:400;letter-spacing:-.035em}
+.wf-feature-wall .wf-title p{color:#756344;font-size:clamp(11px,1.12vw,14px)}
+.wf-feature-wall .wf-section-label{color:#84672d;font-weight:750;letter-spacing:.11em}
+.wf-feature-wall .wf-manager-feature{background:linear-gradient(130deg,#fffaf0,#f5e7c9 62%,#ead4a2);border:1px solid #c4a165;box-shadow:0 10px 25px #8b682d17,inset 0 0 0 1px #fffcf1;min-height:174px}
+.wf-feature-wall .wf-manager-feature:before{background:linear-gradient(115deg,transparent 23%,#fffefa72 48%,transparent 68%)}
+.wf-feature-wall .wf-manager-feature small{color:#805c21}
+.wf-feature-wall .wf-manager-feature h2{color:#302a20}
+.wf-feature-wall .wf-manager-feature p{color:#735c35}
+.wf-feature-wall .wf-manager-portrait{aspect-ratio:4/5;width:clamp(91px,10vw,134px);border-radius:16px;border:3px solid #c19c5c;outline:1px solid #d6b97d;outline-offset:3px;box-shadow:0 7px 22px #73532935}
+.wf-feature-wall .wf-manager-portrait img{border-radius:12px;object-fit:cover;object-position:center 23%}
+.wf-feature-wall .wf-person{background:linear-gradient(135deg,#fffefa,#faf4e7);border-color:#d9c9a5;box-shadow:0 4px 12px #8b682d0a}
+.wf-feature-wall .wf-person:hover,.wf-feature-wall .wf-person:focus-within{border-color:#b58e4a;background:linear-gradient(130deg,#fffdf7,#f2e7cb);box-shadow:0 7px 17px #8b682d13}
+.wf-feature-wall .wf-person small{color:#896b34}
+.wf-feature-wall .wf-person h3{color:#302a20}
+.wf-feature-wall .wf-person p{color:#6f6555}
+.wf-feature-wall .wf-principal{background:linear-gradient(135deg,#fffefa,#f3e8cc);border:1px solid #c2a364;box-shadow:0 6px 17px #9e77351a}
+.wf-feature-wall .wf-principal .wf-photo{width:clamp(70px,8.1vw,105px);aspect-ratio:1;border-radius:14px;border:2px solid #be9c60;outline:1px solid #dabe84;outline-offset:3px;box-shadow:0 5px 15px #7d5f2a18}
+.wf-feature-wall .wf-principal .wf-photo img{border-radius:11px;object-fit:cover;object-position:51% 20%}
+.wf-feature-wall .wf-medal{background:linear-gradient(140deg,#fff3d0,#e7ce8c 50%,#c49e5f);color:#6c4a16;border-color:#b99a5b;box-shadow:0 3px 10px #80612b22}
+.wf-feature-wall .wf-photo-slot{outline-color:#bea06a;color:#72501d}
+.wf-feature-wall .wf-mentor{background:linear-gradient(135deg,#fffaf0,#f4e8ce);border:1px solid #d2b77e;box-shadow:0 5px 15px #8b682d0b}
+.wf-feature-wall .wf-mentor:before{background:linear-gradient(112deg,transparent 23%,#fffefb6b 48%,transparent 68%)}
+.wf-feature-wall .wf-mentor small{color:#876329}
+.wf-feature-wall .wf-mentor h2{color:#302a20}
+.wf-feature-wall .wf-mentor p{color:#6f6555}
+.wf-feature-wall .wf-foot{color:#7a6b50}
+.wf-feature-wall .wf-foot a{color:#765722;text-decoration-color:#b89a5c}
+.wf-feature-wall .wf-photo:hover,.wf-feature-wall .wf-photo:focus-visible{outline-color:#9a7437}
+body.dark .wf-feature-wall{color:#f4ead5;background:radial-gradient(ellipse at 0% 0%,#473b24,#282c27 56%,#191e1b);border-color:#a48755;box-shadow:none}
+body.dark .wf-feature-wall .wf-title h1,body.dark .wf-feature-wall .wf-person h3,body.dark .wf-feature-wall .wf-mentor h2,body.dark .wf-feature-wall .wf-manager-feature h2{color:#fff2d5}
+body.dark .wf-feature-wall .wf-title p,body.dark .wf-feature-wall .wf-section-label,body.dark .wf-feature-wall .wf-manager-feature small,body.dark .wf-feature-wall .wf-person small,body.dark .wf-feature-wall .wf-mentor small{color:#e3c88d}
+body.dark .wf-feature-wall .wf-manager-feature{background:linear-gradient(135deg,#64502b,#3d3423);box-shadow:none;border-color:#bb9b5d}
+body.dark .wf-feature-wall .wf-person{background:linear-gradient(145deg,#33382f,#2d2d24);border-color:#a88b5866;box-shadow:none}
+body.dark .wf-feature-wall .wf-principal,body.dark .wf-feature-wall .wf-mentor{background:linear-gradient(135deg,#443a24,#292c25);border-color:#b99a59}
+body.dark .wf-feature-wall .wf-person p,body.dark .wf-feature-wall .wf-manager-feature p,body.dark .wf-feature-wall .wf-mentor p,body.dark .wf-feature-wall .wf-foot{color:#e4d4b5}
+body.dark .wf-feature-wall .wf-foot a{color:#f0d292}
+body.dark .wf-feature-wall .wf-person:hover{background:linear-gradient(135deg,#3f412f,#4a3e28);border-color:#d3b474}
+@media(max-width:1000px) and (min-width:701px){.wf-feature-wall .wf-manager-feature{min-height:150px}.wf-feature-wall .wf-manager-portrait{width:clamp(73px,8vw,100px)}.wf-feature-wall .wf-principal .wf-photo{width:clamp(59px,6.8vw,80px)}}
+@media(max-width:700px){.wf-feature-wall .wf-manager-feature{min-height:101px}.wf-feature-wall .wf-manager-portrait{width:65px;border-radius:10px;border-width:2px;outline-offset:2px}.wf-feature-wall .wf-manager-portrait img{border-radius:7px}.wf-feature-wall .wf-principal .wf-photo{width:48px;border-radius:9px;outline-offset:2px}.wf-feature-wall .wf-principal .wf-photo img{border-radius:7px}}
+@media(max-width:700px) and (max-height:720px){.wf-feature-wall .wf-manager-feature{min-height:83px}.wf-feature-wall .wf-manager-portrait{width:53px}.wf-feature-wall .wf-principal .wf-photo{width:40px}}
 </style><script src="catalog-1.js"></script><script src="catalog-2.js"></script><script src="catalog-3.js"></script><script src="catalog-4.js"></script><script src="classroom-3d.js"></script><script src="studio-v3.js"></script></body></html>
