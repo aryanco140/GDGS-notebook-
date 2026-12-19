@@ -258,4 +258,70 @@ body.teacher-wall-mode #view{animation:none}
 @media(max-height:740px){.wf-wall{gap:8px;padding-top:13px;padding-bottom:13px}.wf-title h1{font-size:clamp(25px,3.7vw,41px)}.wf-mentor{padding:10px}.wf-mentor .wf-medal{width:clamp(48px,6vw,73px)}.wf-person{padding-top:7px;padding-bottom:7px;gap:3px}.wf-person .wf-medal{width:clamp(30px,4vw,49px)}.wf-section-label{margin-bottom:4px}.wf-developers .wf-person{min-height:50px}}
 @media(max-width:700px) and (max-height:650px){.wf-wall{min-height:calc(100svh - 76px);gap:6px;padding:10px 8px}.wf-title p{font-size:10px}.wf-mentor{padding:8px}.wf-mentor h2{font-size:21px}.wf-mentor p{font-size:10px}.wf-leaders .wf-person p{display:none}.wf-developers .wf-medal{width:27px}.wf-developers .wf-person{gap:3px;padding:6px;min-height:45px}.wf-person h3{font-size:14px}.wf-foot{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.wf-wall:before,.wf-mentor:before,.wf-mentor .wf-medal,.wf-person,.wf-mentor,.wf-title{animation:none!important}.wf-person{transition:none}}
+
+/* Ordered leadership column with portrait; feature mentor in a separate panel. */
+.wf-column-wall{justify-content:center;gap:clamp(10px,2vh,20px);padding:clamp(14px,2.5vw,35px)}
+.wf-layout{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.88fr);align-items:start;gap:clamp(14px,2.4vw,28px)}
+.wf-column-wall .wf-section-label{text-align:left;margin:0 0 9px;letter-spacing:.11em}
+.wf-column-wall .wf-leaders{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.wf-column-wall .wf-leader-row{display:grid;grid-template-columns:auto minmax(0,1fr);justify-content:start;align-items:center;text-align:left;gap:clamp(9px,1.35vw,17px);padding:clamp(9px,1.2vw,14px);min-width:0;min-height:66px}
+.wf-column-wall .wf-leader-row h3{font-size:clamp(19px,2vw,29px);margin:2px 0 4px;line-height:1.1;overflow-wrap:normal}
+.wf-person-copy{min-width:0}
+.wf-column-wall .wf-leader-row small{font-size:11px;letter-spacing:.07em}
+.wf-column-wall .wf-leader-row .wf-medal{width:clamp(42px,5.1vw,63px);font-size:clamp(16px,1.9vw,23px);grid-column:1}
+.wf-column-wall .wf-leader-row p{font-size:clamp(11px,1vw,13px);margin:0}
+.wf-column-wall .wf-principal{border-color:#e2c581;background:linear-gradient(125deg,#8a6a2b3d,#f3d6990e);box-shadow:inset 0 0 16px #d8b65b13}
+.wf-column-wall .wf-principal .wf-photo{width:clamp(48px,6vw,72px);padding:3px;position:relative;overflow:hidden;border:2px solid #f1cb79;outline:1px solid #b88d45;outline-offset:2px}
+.wf-photo span{grid-area:1/1}
+.wf-photo img{width:100%;height:100%;position:absolute;inset:0;display:block;object-fit:cover;object-position:center 26%;border-radius:50%;background:#e7c883}
+.wf-photo img[hidden]{display:none}
+.wf-photo:hover,.wf-photo:focus-visible{outline:3px solid #f5d891;outline-offset:3px}
+.wf-credit-column{display:flex;flex-direction:column;gap:clamp(11px,1.8vh,20px)}
+.wf-column-wall .wf-mentor{display:flex;flex-direction:column;text-align:center;padding:clamp(13px,2vw,23px);gap:10px;min-height:162px}
+.wf-column-wall .wf-mentor h2{font-size:clamp(22px,2.6vw,32px)}
+.wf-column-wall .wf-mentor .wf-medal{width:clamp(60px,6vw,83px)}
+.wf-column-wall .wf-mentor p{font-size:clamp(11px,1.1vw,13px)}
+.wf-column-wall .wf-developers{grid-template-columns:minmax(0,1fr);gap:8px}
+.wf-column-wall .wf-developers .wf-person{padding:10px 13px;gap:3px 10px}
+.wf-column-wall .wf-developers .wf-person h3{font-size:clamp(18px,1.9vw,25px)}
+.wf-column-wall .wf-developers .wf-person small{font-size:10px}
+.wf-column-wall .wf-foot{display:block;line-height:1.4;max-width:760px;align-self:center}
+.wf-column-wall .wf-foot a{text-decoration:underline;color:#f4d891;text-underline-offset:2px}
+@media(max-width:900px){.wf-layout{gap:13px}.wf-column-wall .wf-leader-row{padding:9px;gap:9px}.wf-column-wall .wf-leader-row h3{font-size:clamp(17px,2.2vw,22px)}}
+@media(max-width:700px){
+ .wf-column-wall{gap:8px;padding:13px 11px}
+ .wf-layout{grid-template-columns:minmax(0,1fr);gap:10px}
+ .wf-column-wall .wf-section-label{margin-bottom:5px;font-size:10px}
+ .wf-column-wall .wf-leaders{gap:5px}
+ .wf-column-wall .wf-leader-row{min-height:48px;padding:6px 9px;gap:10px}
+ .wf-column-wall .wf-leader-row .wf-medal{width:36px;font-size:14px}
+ .wf-column-wall .wf-principal .wf-photo{width:43px;font-size:16px}
+ .wf-column-wall .wf-leader-row h3{font-size:clamp(16px,4vw,20px);margin:1px 0 2px}
+ .wf-column-wall .wf-leader-row small{font-size:10px}
+ .wf-column-wall .wf-leader-row p{font-size:10px}
+ .wf-credit-column{gap:9px}
+ .wf-column-wall .wf-mentor{flex-direction:row;text-align:left;justify-content:flex-start;padding:9px;gap:9px;min-height:0}
+ .wf-column-wall .wf-mentor .wf-medal{width:48px}
+ .wf-column-wall .wf-mentor h2{font-size:22px}
+ .wf-column-wall .wf-mentor p{font-size:10px;margin-top:3px}
+ .wf-column-wall .wf-developers{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .wf-column-wall .wf-developers .wf-person{padding:7px 5px;gap:2px 5px;min-height:52px}
+ .wf-column-wall .wf-developers .wf-person h3{font-size:clamp(14px,3.65vw,19px)}
+ .wf-column-wall .wf-developers .wf-person small{font-size:9px}
+ .wf-column-wall .wf-developers .wf-person p{font-size:10px}
+ .wf-column-wall .wf-developers .wf-medal{width:30px;font-size:12px}
+ .wf-column-wall .wf-foot{font-size:9px}
+}
+@media(max-width:700px) and (max-height:720px){
+ .wf-column-wall{gap:6px;padding:9px 8px}
+ .wf-column-wall .wf-leader-row p{display:none}
+ .wf-layout,.wf-credit-column{gap:7px}
+ .wf-column-wall .wf-leader-row{min-height:43px;padding:5px 8px}
+ .wf-column-wall .wf-principal .wf-photo{width:39px}
+ .wf-column-wall .wf-leader-row .wf-medal:not(.wf-photo){width:31px}
+ .wf-column-wall .wf-mentor .wf-medal{width:40px}
+ .wf-column-wall .wf-mentor h2{font-size:19px}
+ .wf-column-wall .wf-mentor p{font-size:9px}
+ .wf-column-wall .wf-developers .wf-person{min-height:44px}
+}
 </style><script src="catalog-1.js"></script><script src="catalog-2.js"></script><script src="catalog-3.js"></script><script src="catalog-4.js"></script><script src="classroom-3d.js"></script><script src="studio-v3.js"></script></body></html>
