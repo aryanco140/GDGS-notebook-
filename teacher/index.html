@@ -331,4 +331,33 @@ body.teacher-wall-mode #view{animation:none}
 .wf-column-wall .wf-photo-slot{position:relative;background:radial-gradient(ellipse at 30% 15%,#fff3cc,#d3a653 58%,#aa833b)}
 @media(max-width:700px){.wf-column-wall .wf-leader-row .wf-photo,.wf-column-wall .wf-leader-row .wf-photo-slot{width:43px}}
 @media(max-width:700px) and (max-height:720px){.wf-column-wall .wf-leader-row .wf-photo,.wf-column-wall .wf-leader-row .wf-photo-slot{width:39px}}
+
+/* Feature the Manager; Principal leads the leadership column, followed by educators. */
+.wf-feature-layout{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1.16fr);grid-template-areas:"leaders manager" "leaders developers" "leaders mentor";align-items:start;column-gap:clamp(15px,2.6vw,32px);row-gap:clamp(8px,1.4vh,15px)}
+.wf-manager-area{grid-area:manager;min-width:0}.wf-leadership-area{grid-area:leaders;min-width:0;align-self:stretch;display:flex;flex-direction:column}.wf-developer-area{grid-area:developers;min-width:0}.wf-mentor-area{grid-area:mentor;min-width:0}
+.wf-feature-wall .wf-leadership-area .wf-leaders{display:flex;flex-direction:column;flex:1;gap:10px}
+.wf-feature-wall .wf-leadership-area .wf-leader-row{flex:1;min-height:80px;align-items:center;padding:clamp(12px,1.6vw,22px);border-radius:18px}
+.wf-feature-wall .wf-leadership-area .wf-person-copy h3{font-size:clamp(19px,2.2vw,30px)}
+.wf-feature-wall .wf-leadership-area .wf-principal{flex:1.25;min-height:99px}
+.wf-feature-wall .wf-principal .wf-photo{width:clamp(55px,7vw,91px)}
+.wf-manager-feature{position:relative;overflow:hidden;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(12px,2vw,24px);padding:clamp(14px,2.25vw,28px);min-height:160px;border:1px solid #e6c277;border-radius:20px;background:radial-gradient(ellipse at 1% 4%,#8d6d38,#513d23 54%,#392c1e);box-shadow:0 10px 28px #15110c43,inset 0 0 18px #f6d88618;animation:wf-enter .55s .04s both}
+.wf-manager-feature:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 23%,#ffeac725 48%,transparent 68%);animation:wf-ribbon 8s .4s infinite;pointer-events:none}
+.wf-manager-feature .wf-manager-portrait{width:clamp(86px,10vw,132px);border:3px solid #e2bf6f;outline:1px solid #ffe1a3;outline-offset:4px;overflow:hidden;box-shadow:0 7px 24px #19120866;color:#5b4018;font-size:clamp(23px,3vw,34px)}
+.wf-manager-feature .wf-manager-portrait img{object-position:center 25%}
+.wf-manager-feature small{display:block;font-size:11px;font-weight:750;color:#f2d68f;letter-spacing:.11em;text-transform:uppercase;line-height:1.3}
+.wf-manager-feature h2{font:400 clamp(24px,3.15vw,42px)/1.08 Georgia,serif;color:#fff2ce;margin:3px 0 7px}
+.wf-manager-feature p{font-size:clamp(11px,1.15vw,14px);color:#f8e5c2;line-height:1.35;margin:0}
+.wf-feature-wall .wf-developers{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.wf-feature-wall .wf-developers .wf-person{display:grid;grid-template-columns:auto minmax(0,1fr);padding:10px 8px;gap:3px 7px;min-height:74px}
+.wf-feature-wall .wf-developers .wf-person h3{font-size:clamp(16px,1.8vw,24px);overflow-wrap:normal}
+.wf-feature-wall .wf-developers .wf-person small{font-size:10px}
+.wf-feature-wall .wf-developers .wf-medal{width:clamp(32px,3.3vw,46px)}
+.wf-feature-wall .wf-mentor{flex-direction:row;text-align:left;justify-content:flex-start;padding:12px;min-height:80px;gap:12px;border-radius:15px;background:linear-gradient(125deg,#554123,#352f21);border-color:#d3ab64}
+.wf-feature-wall .wf-mentor .wf-medal{width:clamp(41px,4.7vw,61px);font-size:clamp(18px,2.2vw,26px)}
+.wf-feature-wall .wf-mentor h2{font-size:clamp(20px,2.1vw,28px)}
+.wf-feature-wall .wf-mentor p{font-size:clamp(10px,1vw,12px)}
+@media(max-width:1000px) and (min-width:701px){.wf-feature-layout{column-gap:12px}.wf-feature-wall .wf-developers .wf-person{grid-template-columns:minmax(0,1fr);text-align:center;justify-items:center;gap:3px;padding:8px}.wf-feature-wall .wf-developers .wf-medal{grid-row:auto;width:34px;grid-column:1}.wf-feature-wall .wf-developers .wf-person h3,.wf-feature-wall .wf-developers .wf-person small,.wf-feature-wall .wf-developers .wf-person p{grid-column:1}.wf-manager-feature{min-height:140px;padding:13px;gap:12px}.wf-manager-feature .wf-manager-portrait{width:clamp(68px,8vw,95px)}}
+@media(max-width:700px){.wf-feature-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"manager" "leaders" "developers" "mentor";gap:8px}.wf-manager-feature{padding:10px;gap:12px;min-height:96px;border-radius:14px}.wf-manager-feature .wf-manager-portrait{width:64px;outline-offset:2px;font-size:21px}.wf-manager-feature h2{font-size:clamp(23px,5.8vw,30px);margin:2px 0 4px}.wf-manager-feature small{font-size:10px}.wf-manager-feature p{font-size:10px}.wf-feature-wall .wf-leadership-area .wf-leaders{gap:5px}.wf-feature-wall .wf-leadership-area .wf-leader-row{padding:6px 9px;min-height:47px;border-radius:11px}.wf-feature-wall .wf-leadership-area .wf-person-copy h3{font-size:clamp(16px,4vw,20px)}.wf-feature-wall .wf-leadership-area .wf-principal{min-height:54px}.wf-feature-wall .wf-principal .wf-photo{width:43px}.wf-feature-wall .wf-developers .wf-person{padding:6px 5px;min-height:48px;gap:2px 5px}.wf-feature-wall .wf-developers .wf-person h3{font-size:clamp(14px,3.6vw,18px)}.wf-feature-wall .wf-developers .wf-medal{width:30px}.wf-feature-wall .wf-mentor{padding:7px 8px;min-height:0;gap:8px}.wf-feature-wall .wf-mentor .wf-medal{width:40px}.wf-feature-wall .wf-mentor h2{font-size:20px}.wf-feature-wall .wf-mentor p{font-size:10px}}
+@media(max-width:700px) and (max-height:720px){.wf-feature-layout{gap:6px}.wf-manager-feature{padding:7px 9px;min-height:76px}.wf-manager-feature .wf-manager-portrait{width:54px}.wf-manager-feature h2{font-size:21px}.wf-manager-feature p{display:none}.wf-feature-wall .wf-leadership-area .wf-leader-row{padding:4px 8px;min-height:40px}.wf-feature-wall .wf-leadership-area .wf-principal{min-height:46px}.wf-feature-wall .wf-principal .wf-photo{width:38px}.wf-feature-wall .wf-mentor{padding:6px 8px}.wf-feature-wall .wf-mentor p{display:none}.wf-feature-wall .wf-developers .wf-person{min-height:42px}.wf-feature-wall .wf-section-label{margin-bottom:4px}}
+@media(prefers-reduced-motion:reduce){.wf-manager-feature,.wf-manager-feature:before{animation:none!important}}
 </style><script src="catalog-1.js"></script><script src="catalog-2.js"></script><script src="catalog-3.js"></script><script src="catalog-4.js"></script><script src="classroom-3d.js"></script><script src="studio-v3.js"></script></body></html>
